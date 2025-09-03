@@ -28,7 +28,7 @@ with st.sidebar:
     st.header("Panel de filtros")
     try:
         logo = Image.open("logo.png")  # Coloca un archivo logo.png en el mismo directorio del app
-        st.image(logo, use_column_width=True)
+        st.image(logo, use_container_width=True)
     except Exception:
         st.markdown("**Socialize your knowledge**")
 
@@ -168,3 +168,4 @@ st.write(f"- La correlación **horas promedio vs desempeño** es aproximadamente
 st.write("- Revisa la distribución de desempeño para identificar concentración en ciertas calificaciones (p.ej., sesgo hacia 3 o 4).")
 st.write("- Compara la media de horas por género para detectar diferencias operativas que puedan requerir acciones de balanceo de carga.")
 st.write("- Explora la relación entre **edad** y **salario** para asegurar equidad y competitividad en compensaciones.")
+
