@@ -1,0 +1,5 @@
+streamlit
+altair
+pillow
+pandas
+numpy
